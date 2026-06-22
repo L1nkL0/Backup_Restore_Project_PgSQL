@@ -1,0 +1,7 @@
+{
+  "profiles": {
+    "Backup_Restore_Project_PgSQL": {
+      "commandName": "Project"
+    }
+  }
+}
